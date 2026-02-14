@@ -1,0 +1,71 @@
+<h1>Gerenciador de Vagas</h1>
+
+<form onsubmit="Cadastrar (event)" class="Cadastrar"></form>
+
+<p>Empresa:</p>
+<input/> 
+
+<br></br>
+
+<p>Area:</p>
+<input/>
+
+<br></br>
+
+<p>Descrição:</p>
+<textarea></textarea>
+
+<br></br>
+
+<p>Salario</p>
+<input> 
+<br></br>
+
+<input type="radio" name="tipo_contrato" value="efetiva" required> Efetiva 
+<input type="radio" name="tipo_contrato" value="freelancer"> Freelancer
+
+
+<br></br>
+<input type="radio" name="modo_trabalho" value="remoto" required> Remoto 
+<input type="radio" name="modo_trabalho" value="hibrido"> Hibrido 
+<input type="radio" name="modo_trabalho" value="presencial"> Presencial
+<br></br>
+<input type="radio" name="periodo_trabalho" value="manhã"> Manhã 
+<input type="radio" name="periodo_trabalho" value="tarde"> Tarde 
+<input type="radio" name="periodo_trabalho" value="noite"> Noite 
+
+
+
+<br></br>
+<br></br>
+
+<button>Cadastrar</button>
+
+<form
+
+<br/> <br/>
+
+<h2>Dados Cadastrados</h2>
+
+
+ <table border class="tabelaListagem">
+        <tr>
+            <td> Nome Empresa </td>
+            <td> Area </td>
+            <td> Descrição </td>
+            <td> Salario </td>
+            <td> Tipo de contrato </td>
+            <td> Modo de Trabalho </td>
+            <td> Periodo de trabalho </td>
+        </tr>
+    </table>
+
+
+    <div>
+
+        <select>
+                <option hidden> Tipo Contrato </option>
+
+        </select>
+    </div>
+

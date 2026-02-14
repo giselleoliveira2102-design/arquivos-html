@@ -1,0 +1,35 @@
+<h1> Inputs </h1>
+<p> Como criar campos de interação com o usuario </p>
+<hr/>
+
+<form onsubmit="salvar()" > <!--onsubmint substitui o onclick-->
+
+    <p> Digite seu nome: </p>
+    <input minlength="3" required class="inputNome"/> <!--require é obrigatorio / minlength é minimo -->
+    
+    
+    <p>Digite sua senha:</p>
+    <input type = "password" required class="inputSenha"/>
+    
+    <br/><br/>
+    <button > Salvar </button> 
+
+    
+</form> <!--https://www.w3schools.com/html/html_forms.asp-->
+
+
+<script>
+    function salvar (){
+       let nome = document.querySelector (".inputNome").value
+       alert ("Seja Bem-vindo(a), "+nome)
+
+       let senha = document.querySelector(".inputSenha").value
+
+       if (senha == 123) {
+       alert ("Logado com Sucesso!") 
+    } else {
+        alert ("Senha Incorreta")    
+    }
+
+}
+</script>

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+     font-family: "SN Pro", sans-serif;
+    color: #444;
+    background-color: #F5F5F5;
+    margin: 50px;
+
+}
+
+.menuSuperior {
+    background-color: #FFF;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 1px 2px 3px #DDD; /*SOMBRA pra baixo, pra direita, espalhamento da sombra e cor*/
+
+    /* Espaçamentos */
+    margin: 20px 0px; /* Espaçamento por fora*/
+    padding: 50px; /* Espaço por dentro*/
+}
+
+.menuSuperiorBotao {
+    background-color: #007BFF;
+    color: #FFF;
+    text-decoration: none; /* serve para por ou tirar decoração */ 
+    padding: 08px 16px; /* se colocar apenas um valor, ele vai colocar em todos os lados, se colocar dois valores, o 1° é em cima e o 2° dos lados*/
+    margin: 20px;
+    border-radius: 50px;
+    box-shadow: 1px 2px 3px #DDD;
+}
+
+.menuSuperiorBotao:hover {
+    background-color: #0f4e91;
+    transition: 0.3s;
+}
+
+.card {
+    background-color: #FFF;
+    width: 275px;
+    text-align: center;
+    padding: 20px;      
+    border-radius: 10px;
+    
+}
+
+.cardBotao {
+    background-color: #28A745;
+    border: none ;
+    width: 100%;
+    margin: 0%;
+    
+}

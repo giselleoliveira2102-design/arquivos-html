@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+    background-color: rgb(204, 158, 204); /* aqui é um comentario */
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+p{
+    color: black;
+}
+
+h1 {
+    color: white;
+    background: rgb(158, 5, 158);
+    text-align: center;
+}
+
+.textoDestaque {
+    color:aqua
+}

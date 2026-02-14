@@ -1,0 +1,77 @@
+
+
+<form onsubmit="Cadastrar (event)" class="Cadastrar">
+
+
+<p> Nome completo: </p>
+<input type = "text"  >
+
+<p> E-mail: </p>
+<input type = "email" > 
+
+<p> Idade: </p>
+<input minlength="2" > 
+
+<p> Data de nascimento: </p>
+<input type = "date" >
+
+<p> Telefone: </p>
+<input type = "tel" >
+
+<br><br>
+<label for="Estado:"> Estado </label><br>
+<select name="Estado" id="estado"> 
+    <option value = "" > Selecione um estado </option>
+    <option value = "SP" >São Paulo</option>
+    <option value = "RJ" >Rio de Janeiro</option>
+    <option value = "MG" >Minas Gerais</option>
+    <option value = "ES" >Espirito Santo</option>
+</select>
+
+<option value=""
+
+></option>
+
+<label>Observações:</label><br>
+<textarea class="obs"> </textarea>
+
+<br/><br>
+
+<button> Cadastrar </button>
+
+</form> 
+
+<script> 
+
+    function Cadastrar (e) {}
+
+        e.preventDefault ()
+
+        let nome = document.querySelector (".inputNome").value
+        let email = document.querySelector (".inputEmail").value
+        let idade = document.querySelector (".inputIdade").value
+        let dataNascimento = document.querySelector (".inputDataNascimento").value    
+        let telefone =document.querySelector (".inputTelefone").value 
+        let estado = document.querySelector (".inputEstado").value 
+        let obs = document.querySelector (".inputObs").value 
+
+
+        let conteudo = `
+            ${nome}
+            ${email}
+            ${idade}
+            ${dataNascimento}
+            ${telefone}
+            ${dataNascimento}
+            ${estado}
+            ${obs}
+
+
+        document.querySelector(".").innerHTML += conteudo
+
+        
+    }
+
+
+
+</script>

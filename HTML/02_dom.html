@@ -1,0 +1,30 @@
+<h1>DOM</h1>
+<p>Manipular HTML usando JavaScript</p>
+<hr/>
+
+<p class="textoMensagem" > </p> <!--CLASS ETIQUETA A MENSAGEM-->
+<button onclick="trocarMensagem()">Trocar mensagem</button>
+
+<hr/>
+
+<p class="aparecerMensagem" > </p>
+<button onclick="aparecerMensagem()">🌞</button>
+<button onclick="outraMensagem()">🌙</button>
+
+
+<script>
+    function trocarMensagem (){
+        let mensagem = "Acredite nos seus sonhos!🎈"
+        document.querySelector (".textoMensagem").innerHTML = mensagem  
+    }
+
+    function aparecerMensagem () {
+        let mensagem = "Bom dia! 😎"
+        document.querySelector (".aparecerMensagem").innerHTML = mensagem
+    }
+
+    function outraMensagem(){
+        let mensagem = "Boa noite! 😴"
+         document.querySelector (".outraMensagem").innerHTML = mensagem
+    }
+</script>    
