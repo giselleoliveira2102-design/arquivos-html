@@ -1,0 +1,20 @@
+
+  
+    body {
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    }
+
+    .card {
+      border-radius: 15px;
+    }
+
+    h1 {
+      font-weight: bold;
+      color: #0919f5;
+    }
+
+    .btn-warning {
+      width: 100%;
+      font-weight: bold;
+    }
+

@@ -1,15 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerenciador de Vagas</title>
+<meta charset="UTF-8">
+<title>Gerenciamento de Vagas</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 30px;
+    }
+
+    input, textarea, select{
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0 15px 0;
+    }
+
+    button{
+        padding: 10px 20px;
+        cursor: pointer;
+    }
+
+    table{
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 30px;
+    }
+
+    table, th, td{
+        border: 1px solid #ccc;
+    }
+
+    th{
+        background-color: #f2f2f2;
+    }
+
+    th, td{
+        padding: 10px;
+        text-align: left;
+    }
+</style>
 </head>
 <body>
-    
 
+<h1>Cadastro de Vagas</h1>
 
+<form id="formVaga">
 
-    
+    <label>Empresa:</label>
+    <textarea id="empresa" required></textarea>
+
+    <label>Área:</label>
+    <input type="text" id="area" required>
+
+    <label>Salário:</label>
+    <input type="text" id="salario" required>
+
+    <label>Duração:</label>
+    <input type="text" id="duracao" required>
+
+    <label>Descrição da Vaga:</label>
+    <textarea id="descricao" required></textarea>
+
+    <label>Modo de Trabalho:</label>
+    <select id="modo">
+        <option>Remoto</option>
+        <option>Presencial</option>
+        <option>Híbrido</option>
+    </select>
+
+    <label>Período:</label>
+    <select id="periodo">
+        <option>Manhã</option>
+        <option>Tarde</option>
+        <option>Noite</option>
+    </select>
+
+    <button type="submit">Publicar vaga</button>
+
+</form>
+
+<h2>Vagas Publicadas</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Empresa</th>
+            <th>Área</th>
+            <th>Salário</th>
+            <th>Duração</th>
+            <th>Descrição</th>
+            <th>Modo</th>
+            <th>Período</th>
+        </tr>
+    </thead>
+    <tbody id="tabelaVagas">
+    </tbody>
+</table>
+
+<script>
+document.getElementById("formVaga").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let empresa = document.getElementById("empresa").value;
+    let area = document.getElementById("area").value;
+    let salario = document.getElementById("salario").value;
+    let duracao = document.getElementById("duracao").value;
+    let descricao = document.getElementById("descricao").value;
+    let modo = document.getElementById("modo").value;
+    let periodo = document.getElementById("periodo").value;
+
+    let tabela = document.getElementById("tabelaVagas");
+
+    let novaLinha = tabela.insertRow();
+
+    novaLinha.insertCell(0).innerText = empresa;
+    novaLinha.insertCell(1).innerText = area;
+    novaLinha.insertCell(2).innerText = salario;
+    novaLinha.insertCell(3).innerText = duracao;
+    novaLinha.insertCell(4).innerText = descricao;
+    novaLinha.insertCell(5).innerText = modo;
+    novaLinha.insertCell(6).innerText = periodo;
+
+    document.getElementById("formVaga").reset();
+});
+</script>
+
 </body>
 </html>

@@ -48,9 +48,9 @@
 <h2>Dados Cadastrados</h2>
 
 
- <table border class="tabelaListagem">
+ <table border class="dadosCadastrados">
         <tr>
-            <td> Nome Empresa </td>
+            <td> Empresa </td>
             <td> Area </td>
             <td> Descrição </td>
             <td> Salario </td>
@@ -61,11 +61,38 @@
     </table>
 
 
-    <div>
+    <script>
 
-        <select>
-                <option hidden> Tipo Contrato </option>
+    function Cadastrar (e){
 
-        </select>
-    </div>
+        e.preventDefault ()
+
+        let empresa = document.querySelector (".inputEmpresa").value
+        let area = document.querySelector (".inputArea").value
+        let descricao =document.querySelector (".inputDescricao").value  
+        let salario =document.querySelector (".inputSalario").value  
+        let tipo =document.querySelector (".texttareaTipo").value  
+        let modo=document.querySelector (".texttareaModo").value   
+        let periodo =document.querySelector (".texttareaPeriodo").value  
+
+        let conteudo = `
+        <tr>
+            <td>${empresa}</td>
+            <td>${area}</td>
+            <td>${descricao}</td>
+            <td>${salario}</td>
+            <td>${tipo}</td>
+            <td>${modo}</td>
+            <td>${periodo}</td>
+
+        </tr>`
+
+        document.querySelector(".dadosCadastrados").innerHTML += conteudo
+
+
+    }
+
+</script>
+
+
 
